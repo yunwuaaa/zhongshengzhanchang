@@ -1,2 +1,5 @@
-# yinianchangsheng
+# 一念长生
 修仙小游戏 网址：game.talangs.cn
+## 版本信息：
+当前为测试版
+版本：V0.0.1
